@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "bjmod",
+  "version": "1.0.0",
+  "name": "BJ Mod",
+  "description": "Singleplayer blackjack sa mapama u item frameu.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.bracix.bjmod.BlackjackClient"]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
